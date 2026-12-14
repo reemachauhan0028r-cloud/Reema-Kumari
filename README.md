@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/reemachauhan0028r-cloud/Reema-Kumari/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/reemachauhan0028r-cloud/Reema-Kumari/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/reemachauhan0028r-cloud/Reema-Kumari/tree/master/0204-count-primes) |
+| [0371-sum-of-two-integers](https://github.com/reemachauhan0028r-cloud/Reema-Kumari/tree/master/0371-sum-of-two-integers) |
 | [1492-the-kth-factor-of-n](https://github.com/reemachauhan0028r-cloud/Reema-Kumari/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/reemachauhan0028r-cloud/Reema-Kumari/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Array
@@ -81,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/reemachauhan0028r-cloud/Reema-Kumari/tree/master/0050-powx-n) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0371-sum-of-two-integers](https://github.com/reemachauhan0028r-cloud/Reema-Kumari/tree/master/0371-sum-of-two-integers) |
 <!---LeetCode Topics End-->
